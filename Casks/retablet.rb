@@ -2,8 +2,7 @@ cask "retablet" do
   version "0.1.3"
   sha256 "27fdd27f72e7c50eccc14e5bf78367032e16e23ac2695e87b7b8702246e629dd"
 
-  url "https://github.com/MR-MukundRathi/retablet-releases/releases/download/v#{version}/Retablet.dmg",
-      verified: "github.com/MR-MukundRathi/retablet-releases/"
+  url "https://github.com/MR-MukundRathi/retablet-releases/releases/download/v#{version}/Retablet.dmg"
   name "Retablet"
   desc "Turn an old iPad or any tablet browser into a control deck"
   homepage "https://retablet.com/"

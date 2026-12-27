@@ -1,6 +1,7 @@
 # Retablet Homebrew tap
 
 ```bash
+brew trust mr-mukundrathi/tap
 brew install --cask mr-mukundrathi/tap/retablet
 ```
 
