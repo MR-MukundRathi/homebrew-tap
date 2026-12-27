@@ -5,7 +5,7 @@ cask "retablet" do
   url "https://github.com/MR-MukundRathi/retablet-releases/releases/download/v#{version}/Retablet.dmg",
       verified: "github.com/MR-MukundRathi/retablet-releases/"
   name "Retablet"
-  desc "Turn an old iPad or any tablet browser into a control deck for your Mac"
+  desc "Turn an old iPad or any tablet browser into a control deck"
   homepage "https://retablet.com/"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "retablet" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Retablet.app"
 
