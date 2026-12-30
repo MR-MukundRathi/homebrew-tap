@@ -1,6 +1,6 @@
 cask "retablet" do
-  version "0.1.8"
-  sha256 "3cacf0b52020a441119fb61fdefde5d5ebc0f3ba4bb79ee3ef9c06e96b7713fc"
+  version "0.1.9"
+  sha256 "a96e6dadbd9355e1b7824a7d77b81ec02f5963045c86041070f8bdc73fd28d04"
 
   url "https://github.com/MR-MukundRathi/retablet-releases/releases/download/v#{version}/Retablet.dmg"
   name "Retablet"
